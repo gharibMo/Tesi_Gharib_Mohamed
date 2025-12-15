@@ -1,0 +1,6 @@
+pip install numpy 
+pip install pandas
+pip install openmeteo-requests
+pip install requests-cache retry-requests numpy pandas
+pip install streamlit
+pip install plotly (nel caso che non è stato scaricato con streamlit in automatico)
